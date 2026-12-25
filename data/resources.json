@@ -1,0 +1,31 @@
+[
+  {
+    "title": "Where to start",
+    "items": [
+      {
+        "label": "A suggested order of study for those new to this message",
+        "href": "beginners.html"
+      }
+    ]
+  },
+  {
+    "title": "Series",
+    "items": [
+      {
+        "label": "The Nature of Mankind",
+        "href": "natureofman.html",
+        "note": "seminars from 2017 to 2020"
+      }
+    ]
+  },
+  {
+    "title": "Related sites",
+    "items": [
+      {
+        "label": "The Midnight Cry",
+        "href": "https://www.themidnightcry.co.uk/",
+        "note": "presentations by Parminder Biant and others"
+      }
+    ]
+  }
+]

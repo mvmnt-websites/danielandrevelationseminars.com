@@ -1,0 +1,37 @@
+{
+  "_comment": "keep: only Parminder Biant. aliases: as on The Midnight Cry. legacy_prefixes: every old page is his.",
+  "aliases": {
+    "Parminder": "Parminder Biant",
+    "Curtis": "Curtis Robinson",
+    "Blessing": "Blessing Nyoni",
+    "Terrie": "Terrie Lambert",
+    "Elaine": "Elaine Steiner",
+    "Fel": "Fel House",
+    "Marcia": "Marcia Avent",
+    "Tamina": "Tamina Bläsing",
+    "Tamina Blasing": "Tamina Bläsing",
+    "Arjan": "Arjan den Heijer",
+    "Pedro": "Pedro Benitez",
+    "Eld. T. Mtetwa": "T. Mtetwa",
+    "Terri Lambert": "Terrie Lambert",
+    "Pedro Benítez": "Pedro Benitez",
+    "Aaron": "Aaron Sen",
+    "Katia": "Katia Marion",
+    "Carolina": "Carolina Almeida",
+    "Flucas YPG": "Youth Prophecy Group",
+    "Pedro Benítez Pacheco": "Pedro Benitez",
+    "CR": "Curtis Robinson",
+    "TS": "Tyler Sena"
+  },
+  "legacy_prefixes": {
+    "": "Parminder Biant"
+  },
+  "legacy_names": [
+    "Parminder Biant"
+  ],
+  "keep": {
+    "Parminder Biant": "Parminder|\\bPB\\b"
+  },
+  "legacy_pages": {},
+  "stopped": {}
+}

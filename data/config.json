@@ -1,0 +1,82 @@
+{
+  "site_name": "Daniel and Revelation Seminars",
+  "site_url": "https://www.danielandrevelationseminars.com",
+  "channel_id": "UC6w4zeHE0V_x2OwWMfOFuxw",
+  "channel_url": "https://www.youtube.com/@IPR1989",
+  "channel_name": "Institute for Prophetic Research",
+  "_comment": "Built by the generator in mvmnt-websites/themidnightcry.co.uk. Only Parminder Biant's presentations are shown (data/speakers.json). No motto and no lantern: this site keeps plain wording.",
+  "lantern": false,
+  "since": 2009,
+  "description": "Recordings and notes from seminars given by Parminder Biant since 2009, catalogued by year and seminar.",
+  "lede": "{talks:,} recorded presentations by Parminder Biant from {events:,} seminars since {first}, catalogued by year and seminar.",
+  "nav": [
+    [
+      "",
+      "Home"
+    ],
+    [
+      "archive/",
+      "Archive"
+    ],
+    [
+      "speakers/parminder-biant/",
+      "All presentations"
+    ],
+    [
+      "resources/",
+      "Resources"
+    ],
+    [
+      "contact/",
+      "Contact"
+    ]
+  ],
+  "contact": {
+    "text": "Questions and requests for speaking appointments can be sent to:",
+    "email": "danielandrevelationseminars@gmail.com"
+  },
+  "footer_lines": [
+    "Parminder Biant's material can also be found at <a href=\"https://www.themidnightcry.co.uk/\">TheMidnightCry.co.uk</a>."
+  ],
+  "year_redirects": false,
+  "redirects": {
+    "contact.html": "contact/"
+  },
+  "channels": [
+    {
+      "handle": "IPR1989",
+      "id": "UC6w4zeHE0V_x2OwWMfOFuxw",
+      "name": "Institute for Prophetic Research"
+    },
+    {
+      "handle": "timeisnow3075",
+      "id": "UC9vK5vIsjs51sTl-C5pcNvA",
+      "name": "Time is Now",
+      "heading": "TIN UK"
+    },
+    {
+      "handle": "EDENAEDEN",
+      "id": "UCtfjx7jkJlgk3j4WDjm4Jqw",
+      "name": "Eden to Eden",
+      "heading": ""
+    },
+    {
+      "handle": "themidnightwatch1244",
+      "id": "UCweQlHuWvRfl9JlLScJ4srg",
+      "name": "The Midnight Watch",
+      "heading": "TMW Australia"
+    },
+    {
+      "handle": "DEBministries",
+      "id": "UCAGrKMIpb0wlTupcQnIsYug",
+      "name": "DEB Ministries",
+      "heading": "DEB Netherlands"
+    },
+    {
+      "handle": "whitestonefoundation8285",
+      "id": "UCApdXZhX3mlOvSVndDP6Rvw",
+      "name": "White Stone Foundation",
+      "heading": "WSF Canada"
+    }
+  ]
+}

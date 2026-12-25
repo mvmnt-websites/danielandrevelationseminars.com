@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <!-- An open book, in the same warm orange as The Midnight Cry's mark -->
+  <g fill="none" stroke="#D96B43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M24 13c-4-3-10-4-17-3v25c7-1 13 0 17 3 4-3 10-4 17-3V10c-7-1-13 0-17 3z"/>
+    <path d="M24 13v25"/>
+  </g>
+</svg>

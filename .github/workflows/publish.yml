@@ -1,7 +1,11 @@
-# Publishes the site on GitHub Pages whenever main changes. The site is plain HTML: no build step.
-name: Publish
+# Builds the site with The Midnight Cry's generator, using that site's video catalogue, and publishes it
+# on GitHub Pages. Runs every Wednesday after The Midnight Cry's weekly update has fetched new videos,
+# and whenever main changes here.
+name: Build and publish
 
 on:
+  schedule:
+    - cron: "17 8 * * 3"  # Wednesdays, 08:17 UTC: two hours after The Midnight Cry's update
   workflow_dispatch:
   push:
     branches: [main]
@@ -18,17 +22,34 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Get the generator and the video catalogue
+        uses: actions/checkout@v5
+        with:
+          repository: mvmnt-websites/themidnightcry.co.uk
+          path: generator
+
+      - name: Build
+        env:
+          SITE_ROOT: ${{ github.workspace }}
+          SITE_BASE: ${{ vars.SITE_BASE }}  # set only while previewing at the github.io address
+        run: python3 generator/scripts/build.py
+
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist
+
   deploy:
+    needs: build
     runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v5
-      - name: Leave repository files out of the site
-        run: rm -rf .git .github .gitignore README.md
-      - uses: actions/upload-pages-artifact@v4
-        with:
-          path: .
       - id: deployment
         uses: actions/deploy-pages@v4
